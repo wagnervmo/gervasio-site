@@ -1,0 +1,65 @@
+GERVÁSIO OLIVEIRA E ADVOGADOS ASSOCIADOS | SITE v16
+===================================================
+
+ESTRUTURA DE ARQUIVOS
+index.html     Página inicial (Home)
+areas.html     Áreas de Atuação
+socios.html    Sócios (antiga profissionais.html)
+blog.html      Blog / Artigos
+contato.html   Contato
+landing.html   Landing page para tráfego pago
+
+Suba os 6 arquivos .html e a pasta assets/ (fotos, artes e vídeos)
+para a raiz do servidor, mantendo a estrutura. A fonte já está
+embutida nas páginas.
+Se o servidor antigo tiver links para profissionais.html, criar um
+redirecionamento 301 de profissionais.html para socios.html.
+
+O QUE MUDOU NA v13 E v14
+- Corrigido o erro que impedia as fotos e a fonte de aparecerem
+- Imagens comprimidas (Home caiu de 67 MB para cerca de 4 MB)
+- Home: abertura imersiva com rolagem (a palavra LEGADO se abre na foto
+  e a história avança em 4 capítulos: Legado, Agro, Sucessão, Escritório)
+- Home: seção do agro com foto real e a lista de serviços
+- Home: carrossel de apresentação dos sócios
+- Artes próprias para as 12 áreas de atuação (Home, Áreas e Blog)
+- "Profissionais" virou "Sócios" no menu, rodapé e página
+- Frases de impacto dos sócios preenchidas
+- WhatsApp da recepção (67) 99289-4749 em todos os botões, com
+  mensagem pronta de acordo com a página e a área
+- Endereço completo em todas as páginas e mapa do Google no Contato
+- Formulários do Contato e da Landing enviam direto para o WhatsApp
+- Site adaptado para celular (antes não havia versão mobile)
+- Botão flutuante de WhatsApp em todas as páginas
+- Títulos e descrições para o Google, e dados do escritório no
+  formato que o Google lê (endereço, horário, telefone)
+- Textos revisados, sem travessões
+
+v15: HOME REORGANIZADA
+- Abertura em 4 capítulos: Legado, Agro (Dr. Gervásio), Sucessão
+  (Dra. Anna Flávia) e convite para conversar
+- O Escritório: história, números e propósito numa seção só
+- Especialidades: Agro e Sucessão lado a lado, com serviços e sócio
+- Outras áreas: as 10 demais em carrossel
+- Saíram as faixas repetidas de áreas e as fotos duplicadas
+
+v16: VÍDEO E DESENHO UNIFICADO
+- Abertura em tela cheia com o vídeo institucional em 4K, reduzido para
+  1080p, 1440p (telas de alta densidade) e vertical para celular, com
+  legenda que acompanha cada cena, botão de pausar e menu transparente
+- Texto da abertura enxuto: uma frase, uma descrição curta e um botão
+- Quadros do mesmo filme nos cards de Agro e Sucessão, no fechamento
+  da Home e no topo das páginas internas
+- O Escritório ganhou a foto da sede
+- Outras áreas com setas iguais às do carrossel dos sócios
+- Contato ganhou topo próprio no mesmo padrão das demais páginas
+
+PENDÊNCIAS
+[ ] Número da OAB/MS do escritório (rodapé da Home)
+[ ] Aprovação das frases de impacto pelos sócios
+[ ] Textos completos dos artigos do blog (os links ainda não abrem)
+[ ] Vídeo institucional do agronegócio (o botão de play foi retirado
+    até o vídeo existir)
+[ ] Página de Política de Privacidade (link do aviso de cookies)
+[ ] Confirmar se o telefone fixo (67) 3321-0900 está correto
+[ ] Pixel da Meta e Google Analytics/Tag Manager antes de rodar anúncios
